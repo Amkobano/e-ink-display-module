@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-14T11:34:50.390257",
-  "next_update": "2026-12-15T06:00:00",
+  "timestamp": "2026-12-15T17:34:30.683855",
+  "next_update": "2026-12-16T06:00:00",
   "prayer_times": {
     "fajr": "05:58",
     "shuruq": "07:43",
@@ -11,33 +11,33 @@
   },
   "weather": {
     "current": {
-      "temperature": 8,
-      "feels_like": 7,
-      "humidity": 82,
-      "condition": "Clear",
-      "description": "clear sky",
-      "icon": "01d",
-      "wind_speed": 2.2,
-      "sunrise": 1797232134,
-      "sunset": 1797262019
+      "temperature": 9,
+      "feels_like": 9,
+      "humidity": 80,
+      "condition": "Clouds",
+      "description": "scattered clouds",
+      "icon": "03n",
+      "wind_speed": 0.5,
+      "sunrise": 1797318582,
+      "sunset": 1797348426
     },
     "forecast": [
       {
-        "date": "2026-12-15",
-        "temperature": 10,
-        "rain_chance": 0,
-        "condition": "Clouds"
-      },
-      {
         "date": "2026-12-16",
-        "temperature": 10,
+        "temperature": 9,
         "rain_chance": 0,
         "condition": "Clouds"
       },
       {
         "date": "2026-12-17",
+        "temperature": 11,
+        "rain_chance": 0,
+        "condition": "Clouds"
+      },
+      {
+        "date": "2026-12-18",
         "temperature": 9,
-        "rain_chance": 2,
+        "rain_chance": 0,
         "condition": "Clouds"
       }
     ]
